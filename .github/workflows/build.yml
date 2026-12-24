@@ -94,7 +94,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Set up CMake
-        uses: lukka/get-cmake@v3
+        uses: lukka/get-cmake@latest
         with:
           cmakeVersion: "3.31.7"
 
@@ -332,7 +332,6 @@ jobs:
           SONIC_PI_ENV: test
         run: ctest --verbose
         if: matrix.os == 'windows-latest'
-
 
       - name: Archive Logs
         uses: actions/upload-artifact@v4
