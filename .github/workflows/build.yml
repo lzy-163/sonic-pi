@@ -96,7 +96,7 @@ jobs:
       - name: Set up CMake
         uses: lukka/get-cmake@v3
         with:
-          cmakeVersion: "3.31.7"
+          cmakeVersion: '3.31.7'
 
       # Install Ruby for the windows build
       - uses: ruby/setup-ruby@v1
